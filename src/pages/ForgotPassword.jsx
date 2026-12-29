@@ -28,7 +28,7 @@ function ForgotPassword() {
     try {
 
       const response = await fetch(
-        'http://http://10.32.71.5:8080/api/users/forgot-password',
+        'https://zerodha-springboot-backend.onrender.com/api/users/forgot-password',
         {
           method: 'POST',
           headers: {
@@ -71,7 +71,7 @@ function ForgotPassword() {
     try {
 
       const response = await fetch(
-        'http://http://10.32.71.5:8080/api/users/verify-otp',
+        'https://zerodha-springboot-backend.onrender.com/api/users/verify-otp',
         {
           method: 'POST',
           headers: {
@@ -126,7 +126,7 @@ function ForgotPassword() {
     try {
 
       const response = await fetch(
-        'http://http://10.32.71.5:8080/api/users/reset-password',
+        'https://zerodha-springboot-backend.onrender.com/api/users/reset-password',
         {
           method: 'POST',
           headers: {

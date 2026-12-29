@@ -20,8 +20,8 @@ import {
 function Dashboard() {
   const navigate = useNavigate();
 
-  // Correct Backend URL
-  const API = 'http://10.32.71.5:8080';
+  // Render Backend URL
+  const API = 'https://zerodha-springboot-backend.onrender.com';
 
   const [profile, setProfile] = useState({
     id: null,

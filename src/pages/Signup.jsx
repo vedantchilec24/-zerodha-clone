@@ -35,7 +35,7 @@ function Signup() {
 
     try {
 
-      const response = await fetch('http://http://10.32.71.5:8080/api/users/register', {
+      const response = await fetch('https://zerodha-springboot-backend.onrender.com/api/users/register', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
