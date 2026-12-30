@@ -11,6 +11,8 @@ function Login() {
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState('');
 
+  const API = 'https://zerodha-springboot-backend.onrender.com';
+
   const handleLogin = async (e) => {
 
     e.preventDefault();
@@ -20,7 +22,7 @@ function Login() {
     try {
 
       const response = await fetch(
-        'http://10.32.71.5:8080/api/users/login',
+        `${API}/api/users/login`,
         {
           method: 'POST',
           headers: {
